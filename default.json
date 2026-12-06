@@ -5,20 +5,29 @@
   "requireConfig": "optional",
   "cloneSubmodules": true,
   "platformAutomerge": false,
-  "gitIgnoredAuthors": ["114827586+autofix-ci[bot]@users.noreply.github.com"],
+  "gitIgnoredAuthors": [
+    "114827586+autofix-ci[bot]@users.noreply.github.com"
+  ],
   "minimumReleaseAge": "3 days",
   "prConcurrentLimit": 5,
+  "schedule": ["* 2-4 * * *"],
+  "timezone": "America/Denver",
   "lockFileMaintenance": {
     "enabled": true,
     "automerge": true
   },
   "vulnerabilityAlerts": {
-    "enabled": true
+    "enabled": true,
+    "prConcurrentLimit": 5
   },
   "packageRules": [
     {
       "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
       "automerge": true
+    },
+    {
+      "matchUpdateTypes": ["lockFileMaintenance"],
+      "minimumReleaseAge": null
     }
   ]
 }
