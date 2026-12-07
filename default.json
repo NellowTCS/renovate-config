@@ -11,6 +11,7 @@
   "minimumReleaseAge": "3 days",
   "prConcurrentLimit": 5,
   "schedule": ["* 2-4 * * *"],
+  "automergeSchedule": ["* 2-4 * * *"],
   "timezone": "America/Denver",
   "lockFileMaintenance": {
     "enabled": true,
