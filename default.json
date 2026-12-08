@@ -5,6 +5,7 @@
   "requireConfig": "optional",
   "cloneSubmodules": true,
   "platformAutomerge": false,
+  "labels": ["dependencies", "{{{manager}}}"],
   "gitIgnoredAuthors": [
     "114827586+autofix-ci[bot]@users.noreply.github.com"
   ],
