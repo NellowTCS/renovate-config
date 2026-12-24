@@ -31,10 +31,9 @@
       "minimumReleaseAge": null
     },
     {
-      "description": "Group Tauri npm packages and Cargo crates",
       "matchManagers": ["npm", "cargo"],
       "matchPackageNames": ["@tauri-apps/**", "/^tauri(-.*)?$/"],
-      "groupName": "Tauri packages"
+      "groupName": "tauri monorepo"
     }
   ]
 }
